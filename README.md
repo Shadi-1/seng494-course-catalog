@@ -6,19 +6,20 @@ A web application built with Laravel where students can browse available univers
 
 1. Clone the repository and open the project folder:
    git clone https://github.com/Shadi-1/seng494-course-catalog.git
+   
    cd seng494-course-catalog
 
-2. Install PHP dependencies:
+3. Install PHP dependencies:
    composer install
 
-3. Create the .env file and generate the application key:
+4. Create the .env file and generate the application key:
    cp .env.example .env
    php artisan key:generate
 
-4. Run database migrations and seed the sample instructors and courses:
+5. Run database migrations and seed the sample instructors and courses:
    php artisan migrate --seed
 
-5. Start the local server:
+6. Start the local server:
    php artisan serve
    Open http://127.0.0.1:8000/courses in your browser.
 
